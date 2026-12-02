@@ -1,4 +1,3 @@
-
 # testes/teste_usuario.py — confere a classe Usuario e os papéis
 from usuarios.usuario import Usuario
 

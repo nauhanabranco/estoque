@@ -1,4 +1,3 @@
-
 # papeis.py — os cargos do sistema e o que cada um pode fazer
 # São os mesmos quatro papéis do sistema Almox. Uma pessoa pode ter mais de
 # um:

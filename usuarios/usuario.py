@@ -1,4 +1,3 @@
-
 # usuario.py — a classe Usuario: quem é a pessoa e o que ela pode fazer
 # A senha nunca fica guardada como foi digitada: guardamos só o resumo (hash).
 
@@ -78,5 +77,3 @@ class Usuario:
             "supervisor": self.supervisor,
             "situacao": self.situacao
         }
-
-
