@@ -7,3 +7,4 @@ httpx
 mysql-connector-python
 
 certifi
+secret

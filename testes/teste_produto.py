@@ -1,4 +1,4 @@
-from produto import Produto
+from produtos.produto import Produto
 #criação do produto 1
 p1 = Produto()
 p1.nome = "Macarrão parafuso"
