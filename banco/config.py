@@ -18,7 +18,7 @@ CONFIG = {
 
     "password": "UGl7Eu1GcB2VEGvF",     # ← a senha que a professora passa
 
-    "database": "almox_nauhana",       # ← o SEU banco (ex.: almox_ana)
+    "database": "almoxarifado",       # ← o SEU banco (ex.: almox_ana)
 
     # A nuvem só aceita conexão segura: o certifi entrega o certificado
 
