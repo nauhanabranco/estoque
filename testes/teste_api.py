@@ -1,4 +1,3 @@
-testes/teste_api.py
 
 # testes/teste_api.py — chama a API como o front vai chamar, sem abrir o navegador
 

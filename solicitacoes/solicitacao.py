@@ -29,7 +29,7 @@ class SolicitacaoCompra:
         self.historico = []
         self._registrar(solicitante, "Solicitação aberta")
 
-# Monta a SolicitacaoCompra com o que veio do banco. O construtor já
+    # Monta a SolicitacaoCompra com o que veio do banco. O construtor já
 
     # registra "Solicitação aberta"; aqui trocamos tudo pelo que estava gravado.
 
